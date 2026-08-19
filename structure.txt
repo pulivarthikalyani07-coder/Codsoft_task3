@@ -1,0 +1,9 @@
+CodSoft_PythonProgramming_Task3
+│
+├── random_pass.py
+├── README.md
+├── requirements.txt
+└── screenshots & video link
+    ├── interface.png
+    ├── output.png
+    └── video link
